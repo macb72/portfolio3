@@ -10,58 +10,65 @@ interface SkillGroup {
 
 const skillGroups: SkillGroup[] = [
   {
-    category: "Core Expertise",
+    category: "Languages",
     accent: "neon-cyan",
     skills: [
+      { name: "TypeScript", level: 92 },
       { name: "JavaScript (ES6+)", level: 95 },
-      { name: "TypeScript", level: 85 },
-      { name: "ReactJS", level: 95 },
-      { name: "React Hooks", level: 95 },
-      { name: "Next.js (SSR/SSG)", level: 75 },
+      { name: "HTML5", level: 95 },
+      { name: "CSS3", level: 92 },
     ],
   },
   {
-    category: "State & Architecture",
+    category: "Frontend",
     accent: "neon-purple",
     skills: [
+      { name: "React", level: 95 },
+      { name: "TanStack Query", level: 88 },
+      { name: "Zustand", level: 88 },
       { name: "Redux", level: 90 },
-      { name: "Zustand", level: 85 },
-      { name: "Component Architecture", level: 90 },
-      { name: "Design Systems", level: 85 },
-      { name: "State Management", level: 92 },
+      { name: "Next.js", level: 78 },
+      { name: "React Router", level: 85 },
+      { name: "Bootstrap", level: 80 },
     ],
   },
   {
-    category: "Styling & UI",
+    category: "Testing",
     accent: "neon-green",
     skills: [
-      { name: "HTML5 / CSS3", level: 95 },
-      { name: "Sass / PostCSS", level: 85 },
-      { name: "Pixel-Perfect UI", level: 90 },
-      { name: "WCAG Accessibility", level: 80 },
-      { name: "Responsive Design", level: 92 },
+      { name: "Vitest", level: 82 },
+      { name: "React Testing Library", level: 85 },
+      { name: "Playwright", level: 78 },
+      { name: "Jest", level: 82 },
+      { name: "Cypress", level: 75 },
+      { name: "TDD", level: 80 },
     ],
   },
   {
-    category: "Performance & Testing",
+    category: "Tools & Delivery",
     accent: "neon-blue",
     skills: [
-      { name: "Browser Profiling", level: 80 },
-      { name: "Render Optimization", level: 85 },
-      { name: "Jest", level: 80 },
-      { name: "React Testing Library", level: 78 },
-      { name: "Cypress", level: 72 },
+      { name: "Vite", level: 88 },
+      { name: "Webpack", level: 82 },
+      { name: "Git", level: 92 },
+      { name: "Docker", level: 72 },
+      { name: "Azure DevOps", level: 78 },
+      { name: "REST APIs", level: 90 },
+      { name: "CI/CD", level: 80 },
+      { name: "Unix / Linux", level: 75 },
     ],
   },
   {
-    category: "Tools & Integration",
+    category: "Architecture & Performance",
     accent: "neon-pink",
     skills: [
-      { name: "RESTful APIs", level: 90 },
-      { name: "Git", level: 90 },
-      { name: "Vite / Webpack", level: 82 },
-      { name: "CI/CD & Azure DevOps", level: 75 },
-      { name: "Chrome Extension APIs", level: 78 },
+      { name: "State Management", level: 92 },
+      { name: "Component Architecture", level: 92 },
+      { name: "Design Systems", level: 88 },
+      { name: "RBAC", level: 82 },
+      { name: "Accessibility (WCAG)", level: 82 },
+      { name: "Performance Optimization", level: 88 },
+      { name: "Responsive Web Design", level: 92 },
     ],
   },
 ];
@@ -141,11 +148,11 @@ export default function Skills() {
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Technical arsenal
+            Technical skills
           </h2>
           <p className="text-lg text-soft max-w-2xl">
-            The tools and technologies I reach for daily — refined through 6+ years of building
-            production systems at scale.
+            Languages, frameworks, and tools I use to build production React applications,
+            experimentation platforms, and analytics systems at scale.
           </p>
         </div>
 

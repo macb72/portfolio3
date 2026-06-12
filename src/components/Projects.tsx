@@ -8,6 +8,9 @@ import {
   Chrome,
   Layout,
   Star,
+  RefreshCw,
+  Network,
+  Bot,
 } from "lucide-react";
 
 const projects = [
@@ -16,41 +19,74 @@ const projects = [
     title: "A/B Testing Platform",
     tag: "Platform Architecture",
     description:
-      "Zero-to-one internal product serving 3+ Jio product teams. Full experiment lifecycle — configuration, audience segmentation, analytics dashboards, and admin workflows — built as a unified frontend surface.",
-    metrics: ["3+ teams served", "Full experiment lifecycle", "Self-serve platform"],
+      "Architected the frontend for an internal A/B testing and personalization platform — experiment configuration, audience targeting, analytics dashboards, and admin workflows serving multiple product teams.",
+    metrics: ["Multi-team platform", "Experiment lifecycle", "Admin workflows"],
     gradient: "from-neon-cyan/20 to-neon-blue/10",
     borderColor: "border-neon-cyan/20",
     accentColor: "text-neon-cyan",
+  },
+  {
+    icon: RefreshCw,
+    title: "Platform Modernization",
+    tag: "Legacy Modernization",
+    description:
+      "Led migration from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite — reducing bundle size by 65% and runtime dependencies by 80%+.",
+    metrics: ["React 19 + TypeScript", "65% bundle reduction", "TanStack Query + Zustand"],
+    gradient: "from-neon-purple/20 to-neon-pink/10",
+    borderColor: "border-neon-purple/20",
+    accentColor: "text-neon-purple",
   },
   {
     icon: BarChart3,
     title: "Analytics Dashboard Suite",
     tag: "Data Visualization",
     description:
-      "Self-serve analytics with dynamic date-range filters, KPI cards, trend charts, and behavioral breakdowns. Transformed how product and growth teams interact with experiment data — from days of waiting to minutes of discovery.",
-    metrics: ["~65% fewer data requests", "Self-serve analysis", "Real-time KPIs"],
-    gradient: "from-neon-purple/20 to-neon-pink/10",
-    borderColor: "border-neon-purple/20",
-    accentColor: "text-neon-purple",
+      "Self-service analytics dashboards that reduced ad-hoc reporting requests from product and growth teams by approximately 65%, turning days of back-and-forth into minutes of self-service insight.",
+    metrics: ["~65% fewer requests", "Self-serve analysis", "Growth team enablement"],
+    gradient: "from-neon-blue/20 to-neon-cyan/10",
+    borderColor: "border-neon-blue/20",
+    accentColor: "text-neon-blue",
   },
   {
-    icon: Chrome,
-    title: "WYSIWYG Chrome Extension",
-    tag: "Developer Tools",
+    icon: Network,
+    title: "Centralized API Layer",
+    tag: "Infrastructure",
     description:
-      "A visual A/B test authoring tool that replaced 30 minutes of manual DOM scripting with a 5-minute drag-and-drop workflow. Democratized experiment creation — non-engineers now launch tests independently.",
-    metrics: ["6x faster setup", "Zero-code authoring", "Non-engineer friendly"],
+      "Built a centralized API layer with typed contracts, retry mechanisms, request tracing, and standardized error handling — the shared foundation used across the entire experimentation platform.",
+    metrics: ["Typed contracts", "Request tracing", "Standardized errors"],
     gradient: "from-neon-green/20 to-neon-cyan/10",
     borderColor: "border-neon-green/20",
     accentColor: "text-neon-green",
+  },
+  {
+    icon: Chrome,
+    title: "Visual Experiment Authoring",
+    tag: "Developer Tools",
+    description:
+      "Chrome extension for visual experiment authoring that reduced setup time from approximately 30 minutes to under 5 minutes — democratizing experiment creation across teams.",
+    metrics: ["30 min → 5 min", "Visual authoring", "Chrome extension"],
+    gradient: "from-neon-pink/20 to-neon-purple/10",
+    borderColor: "border-neon-pink/20",
+    accentColor: "text-neon-pink",
+  },
+  {
+    icon: Bot,
+    title: "AI-Powered Workflows",
+    tag: "AI Integration",
+    description:
+      "Developed AI-powered chat interfaces and backend services to support internal productivity and platform workflows — bridging conversational UX with platform capabilities.",
+    metrics: ["Chat interfaces", "Internal productivity", "Platform workflows"],
+    gradient: "from-neon-cyan/20 to-neon-purple/10",
+    borderColor: "border-neon-cyan/20",
+    accentColor: "text-neon-cyan",
   },
   {
     icon: Component,
     title: "Shared Component Library",
     tag: "Design Systems",
     description:
-      "12 battle-tested React components adopted across 6+ product modules. Standardized the UI vocabulary of the platform, compressing feature scaffolding from ~3 days to 1 day per feature.",
-    metrics: ["12 components", "6+ modules", "3x faster scaffolding"],
+      "Reusable component library adopted across 6+ modules, reducing feature development effort and improving code reuse across the platform.",
+    metrics: ["6+ modules", "Code reuse", "Faster delivery"],
     gradient: "from-neon-blue/20 to-neon-purple/10",
     borderColor: "border-neon-blue/20",
     accentColor: "text-neon-blue",
@@ -58,21 +94,21 @@ const projects = [
   {
     icon: Layout,
     title: "Design System Migration",
-    tag: "Legacy Modernization",
+    tag: "UI Consistency",
     description:
-      "Led migration of 30+ legacy screens to the organization's unified design system. Eliminated ~60% of one-off CSS overrides and collapsed design review from 4-5 rounds to 1-2 per feature.",
-    metrics: ["30+ screens", "60% CSS reduction", "75% fewer reviews"],
-    gradient: "from-neon-pink/20 to-neon-purple/10",
-    borderColor: "border-neon-pink/20",
-    accentColor: "text-neon-pink",
+      "Migrated 30+ legacy screens to a centralized design system, reducing custom CSS overrides by approximately 60% and improving UI consistency across modules.",
+    metrics: ["30+ screens", "60% CSS reduction", "Unified design system"],
+    gradient: "from-neon-green/20 to-neon-blue/10",
+    borderColor: "border-neon-green/20",
+    accentColor: "text-neon-green",
   },
   {
     icon: Star,
-    title: "JioMart & MyJio",
+    title: "MyJio & JioMart",
     tag: "Consumer Scale",
     description:
-      "Frontend contributions to two of India's largest consumer platforms — an e-commerce app and a utility super-app — serving tens of millions of active users daily. Learned what it means to ship at true scale.",
-    metrics: ["Tens of millions of users", "E-commerce + Utility", "Production-grade QA"],
+      "Frontend development for MyJio and JioMart — consumer applications used by millions of customers. Feature implementation, testing, bug fixes, and production releases at true scale.",
+    metrics: ["Millions of users", "E-commerce + Utility", "Production releases"],
     gradient: "from-neon-cyan/20 to-neon-green/10",
     borderColor: "border-neon-cyan/20",
     accentColor: "text-neon-cyan",
@@ -128,8 +164,8 @@ export default function Projects() {
             Selected contributions
           </h2>
           <p className="text-lg text-soft max-w-2xl">
-            Products and systems I&apos;ve built or significantly shaped — each one a story of
-            impact measured in metrics, not just features.
+            Products and systems I&apos;ve built or significantly shaped at Jio Platforms — from
+            experimentation platforms to consumer apps serving millions.
           </p>
         </div>
 

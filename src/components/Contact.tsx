@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { Mail, Linkedin, Github, MapPin, Send, ExternalLink } from "lucide-react";
+import { Mail, Linkedin, Github, MapPin, Send, ExternalLink, Phone } from "lucide-react";
 
 const links = [
   {
@@ -9,6 +9,12 @@ const links = [
     label: "shaikharafad72@gmail.com",
     href: "mailto:shaikharafad72@gmail.com",
     iconClass: "text-neon-cyan",
+  },
+  {
+    icon: Phone,
+    label: "+91 9372755296",
+    href: "tel:+919372755296",
+    iconClass: "text-neon-green",
   },
   {
     icon: Linkedin,
@@ -65,28 +71,29 @@ export default function Contact() {
           </h2>
 
           <p className="text-lg text-soft max-w-xl mx-auto mb-12 leading-relaxed">
-            I&apos;m always interested in discussing challenging frontend problems, new
-            opportunities, or ways to push the boundaries of what&apos;s possible in the
-            browser.
+            Open to discussing frontend architecture, experimentation platforms, performance
+            optimization, or new opportunities in Mumbai and beyond.
           </p>
 
           {/* Contact cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             {links.map((link) => {
               const Icon = link.icon;
               return (
                 <a
                   key={link.label}
                   href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={link.href.startsWith("http") ? "_blank" : undefined}
+                  rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
                   className="group glass rounded-xl p-5 hover:glow-border transition-all duration-500 flex flex-col items-center gap-3"
                 >
                   <Icon className={`w-6 h-6 ${link.iconClass} group-hover:scale-110 transition-transform`} />
-                  <span className="text-sm text-soft group-hover:text-white transition-colors font-mono">
-                    {link.label.length > 25 ? link.label.slice(0, 25) + "..." : link.label}
+                  <span className="text-sm text-soft group-hover:text-white transition-colors font-mono break-all">
+                    {link.label.length > 28 ? link.label.slice(0, 28) + "..." : link.label}
                   </span>
-                  <ExternalLink className="w-3.5 h-3.5 text-muted opacity-0 group-hover:opacity-100 transition-opacity" />
+                  {link.href.startsWith("http") && (
+                    <ExternalLink className="w-3.5 h-3.5 text-muted opacity-0 group-hover:opacity-100 transition-opacity" />
+                  )}
                 </a>
               );
             })}

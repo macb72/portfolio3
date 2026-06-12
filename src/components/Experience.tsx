@@ -18,10 +18,15 @@ const roles: Role[] = [
     period: "Dec 2023 – Present",
     location: "Navi Mumbai, India",
     highlights: [
-      "Architected the entire frontend for an internal A/B testing and personalization platform — a zero-to-one product now serving 3+ product teams across Jio's ecosystem, handling experiment configuration, audience segmentation, analytics dashboards, and admin workflows.",
-      "Built a self-serve analytics dashboard suite (date-range filters, KPI cards, trend charts, behavioral breakdowns) that eliminated ~65% of ad-hoc data requests from product and growth teams — turning days of back-and-forth into minutes of self-service insight.",
-      "Designed a Zustand-based state architecture with selective subscriptions and aggressive memoization — reducing unnecessary re-renders on large data grids by ~40% and transforming scroll/filter responsiveness from sluggish to instant.",
-      "Drove frontend quality culture: structured code reviews and hands-on mentorship cut average PR revision rounds from 4 to 2 across three engineers over six months.",
+      "Architected the frontend for an internal A/B testing and personalization platform, enabling experiment configuration, audience targeting, analytics dashboards, and admin workflows across multiple product teams.",
+      "Led the modernization of a large React application from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite, improving maintainability, scalability, and developer experience.",
+      "Reduced production bundle size by 65% and runtime dependencies by more than 80% through code splitting, dependency rationalization, and build optimization.",
+      "Built a centralized API layer with typed contracts, retry mechanisms, request tracing, and standardized error handling used across the platform.",
+      "Built a self-service analytics dashboard suite that reduced ad-hoc reporting requests from product and growth teams by approximately 65%.",
+      "Designed scalable state-management patterns for data-intensive modules, improving rendering performance, UI responsiveness, and simplifying production troubleshooting.",
+      "Developed a Chrome extension for visual experiment authoring, reducing setup time from approximately 30 minutes to under 5 minutes.",
+      "Developed AI-powered chat interfaces and backend services to support internal productivity and platform workflows.",
+      "Led frontend quality initiatives through code reviews, mentorship, engineering best practices, and active participation in Agile ceremonies including sprint planning, backlog refinement, and team reviews.",
     ],
   },
   {
@@ -30,9 +35,12 @@ const roles: Role[] = [
     period: "Sep 2020 – Nov 2023",
     location: "Navi Mumbai, India",
     highlights: [
-      "Delivered end-to-end React + TypeScript features across 5+ product modules — from Figma handoff through API integration, error states, and cross-browser validation — independently and at production quality.",
-      "Created a shared component library of 12 reusable React components adopted across 6+ modules, compressing per-feature UI scaffolding from ~3 days to 1 day — a 3x acceleration in delivery velocity.",
-      "Executed a systematic migration of 10+ class-based components to functional React with hooks — shrinking average file size by ~30% and eliminating prop-drilling in two of the most complex views in the platform.",
+      "Delivered end-to-end React features across 5+ platform modules, from UI implementation to API integration and production deployment.",
+      "Migrated 30+ legacy screens to a centralized design system, reducing custom CSS overrides by approximately 60% and improving UI consistency.",
+      "Built and maintained a reusable component library adopted across 6+ modules, reducing feature development effort and improving code reuse.",
+      "Modernized legacy codebases by converting 10+ class components to functional components with hooks, improving maintainability and reducing code complexity.",
+      "Collaborated with product managers, designers, and backend engineers in an Agile environment to deliver user-facing features and platform capabilities.",
+      "Contributed to code reviews, frontend architecture discussions, performance optimization initiatives, and production issue investigation.",
     ],
   },
   {
@@ -41,8 +49,9 @@ const roles: Role[] = [
     period: "Aug 2019 – Aug 2020",
     location: "Navi Mumbai, India",
     highlights: [
-      "Contributed to frontend development on JioMart and MyJio — consumer-facing platforms serving tens of millions of active users, where every change shipped at massive scale.",
-      "Surfaced 4 blockers and 22 critical defects across testing cycles, directly improving release stability and earning trust as a reliable quality gate in the team's shipping pipeline.",
+      "Contributed to frontend development for MyJio and JioMart, supporting applications used by millions of customers.",
+      "Worked on feature implementation, testing, bug fixes, and production releases.",
+      "Gained experience in large-scale frontend development, debugging, and software delivery.",
     ],
   },
 ];
@@ -111,11 +120,11 @@ export default function Experience() {
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            6 years at Jio Platforms
+            Jio Platforms Limited
           </h2>
           <p className="text-lg text-soft max-w-2xl">
-            From graduate trainee to senior engineer — building at scale, shipping to millions,
-            and raising the bar for frontend quality.
+            From graduate trainee to senior engineer — building experimentation platforms,
+            analytics systems, and consumer products at scale.
           </p>
         </div>
 

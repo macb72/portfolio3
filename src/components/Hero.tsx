@@ -77,7 +77,7 @@ export default function Hero() {
     initGSAP();
   }, []);
 
-  const headlineWords = ["Crafting", "Digital", "Experiences", "at", "Scale"];
+  const headlineWords = ["Building", "React", "Platforms", "at", "Scale"];
 
   return (
     <section
@@ -108,7 +108,7 @@ export default function Hero() {
             <span
               key={i}
               className={`hero-headline-word inline-block mr-4 opacity-0 ${
-                i === 2 ? "text-neon-cyan glow-text" : "text-white"
+                i === 1 ? "text-neon-cyan glow-text" : "text-white"
               }`}
             >
               {word}
@@ -118,10 +118,10 @@ export default function Hero() {
 
         {/* Sub */}
         <p className="hero-sub text-lg md:text-xl text-soft max-w-2xl mx-auto mb-10 opacity-0 leading-relaxed">
-          6+ years engineering{" "}
-          <span className="text-neon-cyan font-medium">production React applications</span> at
-          Jio Platforms — from high-traffic consumer apps to enterprise analytics platforms
-          serving millions.
+          6+ years building{" "}
+          <span className="text-neon-cyan font-medium">React applications</span>, experimentation
+          platforms, analytics systems, and consumer products at Jio Platforms — consistently
+          recognized as an A+ performer for six consecutive years.
         </p>
 
         {/* Stats row */}
@@ -129,8 +129,8 @@ export default function Hero() {
           {[
             { value: "6+", label: "Years Experience" },
             { value: "A+", label: "Perf. Rating × 6" },
-            { value: "30+", label: "Screens Migrated" },
-            { value: "65%", label: "Data Requests Cut" },
+            { value: "65%", label: "Bundle Size Cut" },
+            { value: "80%+", label: "Fewer Dependencies" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="font-mono text-2xl md:text-3xl font-bold text-neon-cyan counter-glow">

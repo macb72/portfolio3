@@ -4,13 +4,16 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Mohd Arfat A Shaikh — Senior Frontend Engineer",
   description:
-    "Senior Frontend Engineer with 6+ years shipping production React applications. Specializing in component architecture, state management, and rendering performance.",
+    "Senior Frontend Engineer with 6+ years building React applications, experimentation platforms, analytics systems, and consumer products at Jio Platforms. Experienced in frontend architecture, performance optimization, state management, and developer tooling.",
   keywords: [
-    "Frontend Engineer",
+    "Senior Frontend Engineer",
     "React",
     "TypeScript",
+    "TanStack Query",
+    "Zustand",
     "Next.js",
-    "Senior Developer",
+    "A/B Testing",
+    "Experimentation Platform",
   ],
 };
 

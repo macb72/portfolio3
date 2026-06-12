@@ -1,38 +1,38 @@
 "use client";
 
 import { useEffect } from "react";
-import { Code2, Layers, Zap, Users } from "lucide-react";
+import { Code2, Layers, Zap, Users, GraduationCap } from "lucide-react";
 
 const pillars = [
   {
     icon: Code2,
-    title: "Architecture-First",
+    title: "Platform Modernization",
     description:
-      "I design component systems and state layers before writing a single line of UI code. Zustand stores with selective subscriptions, shared component libraries, and pixel-perfect design system implementations — built to scale across teams.",
+      "Led the modernization of an enterprise experimentation platform from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite — improving maintainability, scalability, and developer experience.",
     iconBoxClass: "bg-neon-cyan/10 border-neon-cyan/20",
     iconClass: "text-neon-cyan",
   },
   {
     icon: Zap,
-    title: "Performance Obsessed",
+    title: "Performance & Scale",
     description:
-      "From eliminating ~40% unnecessary re-renders on data grids to profiling rendering bottlenecks in high-traffic consumer apps — I treat every millisecond as user trust earned or lost.",
+      "Reduced production bundle size by 65% and runtime dependencies by more than 80% through code splitting, dependency rationalization, and build optimization. Designed state-management patterns for data-intensive modules that improve rendering performance and UI responsiveness.",
     iconBoxClass: "bg-neon-green/10 border-neon-green/20",
     iconClass: "text-neon-green",
   },
   {
     icon: Layers,
-    title: "Full Surface Ownership",
+    title: "Experimentation & Analytics",
     description:
-      "Figma handoff to production deployment — API integration, error boundaries, cross-browser validation, accessibility. I own the entire frontend surface end-to-end, independently.",
+      "Architected the frontend for an internal A/B testing and personalization platform — experiment configuration, audience targeting, analytics dashboards, and admin workflows. Built self-service analytics that cut ad-hoc reporting requests by approximately 65%.",
     iconBoxClass: "bg-neon-purple/10 border-neon-purple/20",
     iconClass: "text-neon-purple",
   },
   {
     icon: Users,
-    title: "Team Multiplier",
+    title: "Quality & Leadership",
     description:
-      "Structured code reviews that cut PR revision rounds in half. A shared component library adopted across 6+ modules. Mentoring engineers to ship faster with fewer defects. My impact multiplies through the team.",
+      "Led frontend quality initiatives through code reviews, mentorship, and engineering best practices. Built reusable component libraries adopted across 6+ modules and actively participate in Agile ceremonies including sprint planning and backlog refinement.",
     iconBoxClass: "bg-neon-blue/10 border-neon-blue/20",
     iconClass: "text-neon-blue",
   },
@@ -73,6 +73,20 @@ export default function About() {
           },
         }
       );
+
+      gsap.fromTo(
+        ".about-education",
+        { opacity: 0, y: 30 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.7,
+          scrollTrigger: {
+            trigger: ".about-education",
+            start: "top 90%",
+          },
+        }
+      );
     };
     init();
   }, []);
@@ -90,19 +104,20 @@ export default function About() {
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Engineering philosophy
+            Professional summary
           </h2>
           <p className="text-lg text-soft max-w-3xl leading-relaxed">
-            I&apos;m a Senior Frontend Engineer at Jio Platforms with a deep focus on building
-            production systems that don&apos;t just work — they{" "}
-            <span className="text-neon-cyan">scale reliably</span>,{" "}
-            <span className="text-neon-purple">perform under pressure</span>, and{" "}
-            <span className="text-neon-green">empower the teams around them</span>. Here&apos;s
-            how I think about the craft.
+            I&apos;m a Senior Frontend Engineer at Jio Platforms with 6+ years of experience
+            building React applications, experimentation platforms, analytics systems, and consumer
+            products. I specialize in{" "}
+            <span className="text-neon-cyan">frontend architecture</span>,{" "}
+            <span className="text-neon-purple">performance optimization</span>,{" "}
+            <span className="text-neon-green">state management</span>, and developer tooling —
+            shipping systems that scale reliably and empower the teams around them.
           </p>
         </div>
 
-        <div className="about-grid grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="about-grid grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           {pillars.map((pillar) => {
             const Icon = pillar.icon;
             return (
@@ -127,6 +142,25 @@ export default function About() {
               </div>
             );
           })}
+        </div>
+
+        <div className="about-education glass rounded-2xl p-8 hover:glow-border transition-all duration-500">
+          <div className="flex items-start gap-5">
+            <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-neon-cyan/10 border border-neon-cyan/20 shrink-0">
+              <GraduationCap className="w-6 h-6 text-neon-cyan" />
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold text-white mb-1">
+                Bachelor of Engineering, Computer Engineering
+              </h3>
+              <p className="text-soft text-[15px] mb-2">
+                University of Mumbai — Mumbai, India
+              </p>
+              <span className="font-mono text-xs text-neon-cyan tracking-wider">
+                Graduated 2019
+              </span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
