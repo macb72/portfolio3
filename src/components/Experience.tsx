@@ -18,14 +18,13 @@ const roles: Role[] = [
     period: "Dec 2023 – Present",
     location: "Navi Mumbai, India",
     highlights: [
-      "Architected the frontend for an internal A/B testing and personalization platform, enabling experiment configuration, audience targeting, analytics dashboards, and admin workflows across multiple product teams.",
+      "Led frontend development of an internal experimentation and personalization platform, evolving an early implementation into a production-ready application supporting experiment configuration, audience targeting, analytics, and administrative workflows across multiple product teams.",
       "Led the modernization of a large React application from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite, improving maintainability, scalability, and developer experience.",
-      "Reduced production bundle size by 65% and runtime dependencies by more than 80% through code splitting, dependency rationalization, and build optimization.",
-      "Built a centralized API layer with typed contracts, retry mechanisms, request tracing, and standardized error handling used across the platform.",
-      "Built a self-service analytics dashboard suite that reduced ad-hoc reporting requests from product and growth teams by approximately 65%.",
-      "Designed scalable state-management patterns for data-intensive modules, improving rendering performance, UI responsiveness, and simplifying production troubleshooting.",
-      "Developed a Chrome extension for visual experiment authoring, reducing setup time from approximately 30 minutes to under 5 minutes.",
-      "Developed AI-powered chat interfaces and backend services to support internal productivity and platform workflows.",
+      "Optimized application performance by reducing production bundle size by 65% and production dependencies by over 80% through code splitting, dependency rationalization, and build optimization.",
+      "Introduced a centralized, type-safe API layer with standardized error handling, retry mechanisms, and request tracing, improving consistency and simplifying frontend integration across the platform.",
+      "Built self-service analytics dashboards and scalable state management patterns for data-intensive modules, improving UI responsiveness while reducing ad-hoc reporting requests from product and growth teams by approximately 65%.",
+      "Built a Chrome extension for visual experiment authoring, reducing experiment setup time from approximately 30 minutes to under 5 minutes for product teams.",
+      "Integrated LLM-powered chat capabilities and backend services into internal productivity tools to automate platform workflows and improve engineering efficiency.",
       "Led frontend quality initiatives through code reviews, mentorship, engineering best practices, and active participation in Agile ceremonies including sprint planning, backlog refinement, and team reviews.",
     ],
   },
@@ -123,13 +122,12 @@ export default function Experience() {
             Jio Platforms Limited
           </h2>
           <p className="text-lg text-soft max-w-2xl">
-            From graduate trainee to senior engineer — building experimentation platforms,
-            analytics systems, and consumer products at scale.
+            From graduate trainee to senior engineer — building scalable React applications
+            across consumer products, enterprise platforms, and internal systems.
           </p>
         </div>
 
         <div className="exp-terminal glass rounded-2xl overflow-hidden glow-border">
-          {/* Terminal Header */}
           <div className="flex items-center gap-2 px-6 py-4 border-b border-white/5 bg-carbon/50">
             <div className="flex gap-2">
               <div className="w-3 h-3 rounded-full bg-red-500/80" />
@@ -142,7 +140,6 @@ export default function Experience() {
           </div>
 
           <div className="flex flex-col md:flex-row">
-            {/* Sidebar tabs */}
             <div className="md:w-64 border-b md:border-b-0 md:border-r border-white/5 p-4 flex md:flex-col gap-2 overflow-x-auto">
               {roles.map((role) => (
                 <button
@@ -168,7 +165,6 @@ export default function Experience() {
               ))}
             </div>
 
-            {/* Content */}
             <div className="flex-1 p-6 md:p-8">
               <div className="mb-6">
                 <h3 className="text-xl md:text-2xl font-semibold text-white mb-3">

@@ -71,11 +71,11 @@ const projects = [
   },
   {
     icon: Bot,
-    title: "AI-Powered Workflows",
+    title: "LLM-Powered Workflows",
     tag: "AI Integration",
     description:
-      "Developed AI-powered chat interfaces and backend services to support internal productivity and platform workflows — bridging conversational UX with platform capabilities.",
-    metrics: ["Chat interfaces", "Internal productivity", "Platform workflows"],
+      "Integrated LLM-powered chat capabilities and backend services into internal productivity tools to automate platform workflows and improve engineering efficiency.",
+    metrics: ["LLM chat interfaces", "Workflow automation", "Engineering productivity"],
     gradient: "from-neon-cyan/20 to-neon-purple/10",
     borderColor: "border-neon-cyan/20",
     accentColor: "text-neon-cyan",

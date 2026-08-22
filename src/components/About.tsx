@@ -6,17 +6,17 @@ import { Code2, Layers, Zap, Users, GraduationCap } from "lucide-react";
 const pillars = [
   {
     icon: Code2,
-    title: "Platform Modernization",
+    title: "Frontend Modernization",
     description:
-      "Led the modernization of an enterprise experimentation platform from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite — improving maintainability, scalability, and developer experience.",
+      "Led the modernization of a large React application from React 16, JavaScript, Redux, and Webpack to React 19, TypeScript, TanStack Query, Zustand, and Vite — improving maintainability, scalability, and developer experience.",
     iconBoxClass: "bg-neon-cyan/10 border-neon-cyan/20",
     iconClass: "text-neon-cyan",
   },
   {
     icon: Zap,
-    title: "Performance & Scale",
+    title: "Performance Optimization",
     description:
-      "Reduced production bundle size by 65% and runtime dependencies by more than 80% through code splitting, dependency rationalization, and build optimization. Designed state-management patterns for data-intensive modules that improve rendering performance and UI responsiveness.",
+      "Reduced production bundle size by 65% and production dependencies by over 80% through code splitting, dependency rationalization, and build optimization. Built scalable state-management patterns for data-intensive modules that improve UI responsiveness.",
     iconBoxClass: "bg-neon-green/10 border-neon-green/20",
     iconClass: "text-neon-green",
   },
@@ -24,7 +24,7 @@ const pillars = [
     icon: Layers,
     title: "Experimentation & Analytics",
     description:
-      "Architected the frontend for an internal A/B testing and personalization platform — experiment configuration, audience targeting, analytics dashboards, and admin workflows. Built self-service analytics that cut ad-hoc reporting requests by approximately 65%.",
+      "Led frontend development of an internal experimentation and personalization platform — evolving an early implementation into a production-ready application with experiment configuration, audience targeting, analytics dashboards, and admin workflows.",
     iconBoxClass: "bg-neon-purple/10 border-neon-purple/20",
     iconClass: "text-neon-purple",
   },
@@ -107,13 +107,12 @@ export default function About() {
             Professional summary
           </h2>
           <p className="text-lg text-soft max-w-3xl leading-relaxed">
-            I&apos;m a Senior Frontend Engineer at Jio Platforms with 6+ years of experience
-            building React applications, experimentation platforms, analytics systems, and consumer
-            products. I specialize in{" "}
-            <span className="text-neon-cyan">frontend architecture</span>,{" "}
-            <span className="text-neon-purple">performance optimization</span>,{" "}
-            <span className="text-neon-green">state management</span>, and developer tooling —
-            shipping systems that scale reliably and empower the teams around them.
+            Senior Frontend Engineer with 6+ years building React applications for consumer
+            products and internal engineering platforms. I specialize in{" "}
+            <span className="text-neon-cyan">frontend modernization</span>,{" "}
+            <span className="text-neon-purple">application architecture</span>,{" "}
+            <span className="text-neon-green">performance optimization</span>, and developer
+            experience — actively working with TypeScript, TanStack Query, Zustand, and Vite.
           </p>
         </div>
 
@@ -151,7 +150,7 @@ export default function About() {
             </div>
             <div>
               <h3 className="text-lg font-semibold text-white mb-1">
-                Bachelor of Engineering, Computer Engineering
+                Bachelor of Engineering in Computer Engineering
               </h3>
               <p className="text-soft text-[15px] mb-2">
                 University of Mumbai — Mumbai, India

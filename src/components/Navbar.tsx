@@ -13,6 +13,17 @@ const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
+const resumeLinks = [
+  {
+    label: "Resume",
+    href: `${basePath}/Mohd_Arfat_Resume_Local.pdf`,
+  },
+  {
+    label: "GCC Resume",
+    href: `${basePath}/Mohd_Arfat_Resume_Gulf.pdf`,
+  },
+];
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -30,10 +41,7 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-        <a
-          href="#"
-          className="flex items-center gap-2 group"
-        >
+        <a href="#" className="flex items-center gap-2 group">
           <Terminal className="w-5 h-5 text-neon-cyan group-hover:drop-shadow-[0_0_8px_rgba(0,240,255,0.6)] transition-all" />
           <span className="font-mono text-sm font-semibold tracking-wider text-white">
             arfat<span className="text-neon-cyan">.dev</span>
@@ -50,15 +58,20 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <a
-            href={`${basePath}/Mohd_Arfat_Resume.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-            download
-            className="text-sm font-mono px-4 py-2 rounded border border-neon-cyan/30 text-neon-cyan hover:bg-neon-cyan/10 hover:border-neon-cyan/60 transition-all duration-300"
-          >
-            Resume
-          </a>
+          <div className="flex items-center gap-2">
+            {resumeLinks.map((resume) => (
+              <a
+                key={resume.href}
+                href={resume.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="text-sm font-mono px-3 py-2 rounded border border-neon-cyan/30 text-neon-cyan hover:bg-neon-cyan/10 hover:border-neon-cyan/60 transition-all duration-300"
+              >
+                {resume.label}
+              </a>
+            ))}
+          </div>
         </div>
 
         <button
@@ -80,6 +93,19 @@ export default function Navbar() {
               className="text-soft hover:text-neon-cyan transition-colors font-mono text-sm tracking-wide"
             >
               {link.label}
+            </a>
+          ))}
+          {resumeLinks.map((resume) => (
+            <a
+              key={resume.href}
+              href={resume.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              download
+              onClick={() => setMobileOpen(false)}
+              className="text-neon-cyan hover:text-neon-cyan/80 transition-colors font-mono text-sm tracking-wide"
+            >
+              {resume.label}
             </a>
           ))}
         </div>

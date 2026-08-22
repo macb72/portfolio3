@@ -13,7 +13,7 @@ const skillGroups: SkillGroup[] = [
     category: "Languages",
     accent: "neon-cyan",
     skills: [
-      { name: "TypeScript", level: 92 },
+      { name: "TypeScript", level: 78 },
       { name: "JavaScript (ES6+)", level: 95 },
       { name: "HTML5", level: 95 },
       { name: "CSS3", level: 92 },
@@ -23,13 +23,11 @@ const skillGroups: SkillGroup[] = [
     category: "Frontend",
     accent: "neon-purple",
     skills: [
-      { name: "React", level: 95 },
+      { name: "React (React 19)", level: 95 },
       { name: "TanStack Query", level: 88 },
       { name: "Zustand", level: 88 },
       { name: "Redux", level: 90 },
-      { name: "Next.js", level: 78 },
       { name: "React Router", level: 85 },
-      { name: "Bootstrap", level: 80 },
     ],
   },
   {
@@ -45,7 +43,7 @@ const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    category: "Tools & Delivery",
+    category: "Tools",
     accent: "neon-blue",
     skills: [
       { name: "Vite", level: 88 },
@@ -55,20 +53,30 @@ const skillGroups: SkillGroup[] = [
       { name: "Azure DevOps", level: 78 },
       { name: "REST APIs", level: 90 },
       { name: "CI/CD", level: 80 },
-      { name: "Unix / Linux", level: 75 },
+      { name: "Claude Code", level: 78 },
+      { name: "Figma", level: 80 },
     ],
   },
   {
-    category: "Architecture & Performance",
+    category: "Architecture",
     accent: "neon-pink",
     skills: [
       { name: "State Management", level: 92 },
       { name: "Component Architecture", level: 92 },
       { name: "Design Systems", level: 88 },
       { name: "RBAC", level: 82 },
+      { name: "API Architecture", level: 88 },
+    ],
+  },
+  {
+    category: "Performance",
+    accent: "neon-cyan",
+    skills: [
+      { name: "Code Splitting", level: 88 },
+      { name: "Lazy Loading", level: 85 },
+      { name: "Bundle Optimization", level: 90 },
       { name: "Accessibility (WCAG)", level: 82 },
-      { name: "Performance Optimization", level: 88 },
-      { name: "Responsive Web Design", level: 92 },
+      { name: "Responsive Design", level: 92 },
     ],
   },
 ];
@@ -151,8 +159,8 @@ export default function Skills() {
             Technical skills
           </h2>
           <p className="text-lg text-soft max-w-2xl">
-            Languages, frameworks, and tools I use to build production React applications,
-            experimentation platforms, and analytics systems at scale.
+            Languages, frameworks, and tools for building scalable React applications in
+            fast-paced Agile environments.
           </p>
         </div>
 

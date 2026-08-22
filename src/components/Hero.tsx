@@ -84,21 +84,18 @@ export default function Hero() {
       ref={containerRef}
       className="relative min-h-screen flex items-center justify-center overflow-hidden grid-pattern"
     >
-      {/* Aura blobs */}
       <div className="hero-aura-1 aura aura-cyan w-[500px] h-[500px] -top-32 -left-32" />
       <div className="hero-aura-2 aura aura-purple w-[600px] h-[600px] -bottom-40 -right-40" />
       <div className="aura aura-blue w-[300px] h-[300px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-20" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        {/* Tag */}
         <div className="hero-tag inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 opacity-0">
           <span className="w-2 h-2 rounded-full bg-neon-green animate-pulse" />
           <span className="font-mono text-xs text-soft tracking-widest uppercase">
-            Senior Frontend Engineer
+            Senior Frontend Engineer · React
           </span>
         </div>
 
-        {/* Headline */}
         <h1
           ref={headlineRef}
           className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.95] tracking-tight mb-8"
@@ -116,15 +113,14 @@ export default function Hero() {
           ))}
         </h1>
 
-        {/* Sub */}
         <p className="hero-sub text-lg md:text-xl text-soft max-w-2xl mx-auto mb-10 opacity-0 leading-relaxed">
           6+ years building{" "}
-          <span className="text-neon-cyan font-medium">React applications</span>, experimentation
-          platforms, analytics systems, and consumer products at Jio Platforms — consistently
-          recognized as an A+ performer for six consecutive years.
+          <span className="text-neon-cyan font-medium">React applications</span> for consumer
+          products and internal engineering platforms — now leading a TypeScript-first
+          modernization at Jio. Specialized in frontend architecture, performance, and developer
+          experience. Highest A+ rating across six consecutive review cycles.
         </p>
 
-        {/* Stats row */}
         <div className="hero-stats flex flex-wrap justify-center gap-6 md:gap-10 mb-12 opacity-0">
           {[
             { value: "6+", label: "Years Experience" },
@@ -143,7 +139,6 @@ export default function Hero() {
           ))}
         </div>
 
-        {/* CTAs */}
         <div className="hero-cta flex flex-wrap justify-center gap-4 mb-16 opacity-0">
           <a
             href="#experience"
@@ -166,7 +161,6 @@ export default function Hero() {
           </a>
         </div>
 
-        {/* Scroll indicator */}
         <div className="hero-scroll opacity-0">
           <a
             href="#about"
